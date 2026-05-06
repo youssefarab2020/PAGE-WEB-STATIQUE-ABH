@@ -1,0 +1,160 @@
+/* 
+ * STRUCTURE DU FICHIER CSS - RAPPORT ABHSHOD
+ * 1. IMPORTATION ET VARIABLES (DESIGN SYSTEM)
+ * 2. BASE ET MISE EN PAGE GLOBALE
+ * 3. BARRE DE NAVIGATION (NAVBAR) DYNAMIQUE
+ * 4. ARTICLE ET CONTENEUR PRINCIPAL
+ * 5. TYPOGRAPHIE ET TITRES PROFESSIONNELS
+ * 6. TABLEAUX ET ÉLÉMENTS DE DONNÉES
+ * 7. IMAGES, FIGURES ET COMPOSANTS NOTION-LIKE
+ * 8. RESPONSIVE DESIGN (ADAPTATION MOBILE)
+ */
+
+/* 1. IMPORTATION DES POLICES ET VARIABLES */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap');
+
+:root {
+    --primary: hsl(215, 80%, 45%);
+    --primary-light: hsl(215, 80%, 95%);
+    --secondary: hsl(190, 70%, 45%);
+    --text-main: hsl(210, 25%, 15%);
+    --text-muted: hsl(210, 15%, 45%);
+    --bg-page: hsl(215, 30%, 98%);
+    --bg-card: hsl(0, 0%, 100%);
+    --border-color: hsl(215, 20%, 90%);
+    --accent-gold: hsl(40, 80%, 50%);
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+    --shadow-md: 0 10px 25px -5px rgba(0,0,0,0.08);
+}
+
+/* 2. BASE ET COMPORTEMENT DE DÉFILEMENT */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    line-height: 1.6;
+    margin: 0;
+    padding: 6rem 1rem 2rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* 3. BARRE DE NAVIGATION (NAVBAR) */
+.navbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar--hidden { transform: translateY(-100%); }
+
+.nav-container {
+    max-width: 950px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.nav-logo img { height: 55px; width: auto; display: block; margin: 0; }
+
+.nav-links { display: flex; gap: 0.5rem; }
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover { color: var(--primary); background: var(--primary-light); }
+
+/* 4. ARTICLE ET CADRE DU RAPPORT */
+article {
+    background: var(--bg-card);
+    max-width: 900px;
+    width: 100%;
+    padding: 3rem 4rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
+}
+
+/* 5. TYPOGRAPHIE ET HIÉRARCHIE DES TITRES */
+h1, h2, h3 { font-family: 'Outfit', sans-serif; color: var(--text-main); font-weight: 700; }
+
+.page-title {
+    font-size: 3.5rem;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+h1 { 
+    font-size: 2.5rem; border-left: 8px solid var(--primary); padding: 0.5rem 0 0.5rem 1.5rem; 
+    background: linear-gradient(to right, var(--primary-light), transparent);
+    border-radius: 0 8px 8px 0; margin-top: 4rem;
+}
+
+h2 { 
+    font-size: 1.85rem; color: var(--primary); border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 0.5rem; width: 100%; margin-top: 3.5rem;
+}
+
+h3 { 
+    font-size: 1.45rem; color: hsl(215, 60%, 35%); display: flex; align-items: center; gap: 0.75rem; margin-top: 3rem;
+}
+
+h3::before { content: ""; width: 12px; height: 12px; background: var(--accent-gold); border-radius: 3px; }
+
+/* 6. TABLEAUX ET PRÉSENTATION DES DONNÉES */
+.simple-table {
+    width: 100%; border-collapse: separate; border-spacing: 0; margin: 2rem 0;
+    border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color);
+}
+
+.simple-table thead { background-color: var(--primary); color: white; }
+
+.simple-table th { padding: 1.2rem 1rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.simple-table td { padding: 1rem; border-bottom: 1px solid var(--border-color); }
+
+.simple-table tr:nth-child(even) { background-color: var(--primary-light); }
+
+/* 7. IMAGES, FIGURES ET CALLOUTS */
+.image { margin: 2.5rem 0; text-align: center; }
+
+.image img { 
+    border-radius: 12px; box-shadow: var(--shadow-md); border: 4px solid white; transition: transform 0.3s;
+}
+
+.image img:hover { transform: scale(1.02); }
+
+.bulleted-list { padding-left: 1.5rem; list-style: none; }
+
+.bulleted-list li::before { content: "•"; color: var(--primary); font-weight: bold; margin-left: -1.2em; width: 1.2em; display: inline-block; }
+
+/* 8. RESPONSIVE DESIGN (ADAPTATION ÉCRANS MOBILES) */
+@media (max-width: 768px) {
+    article { padding: 1.5rem; }
+    .page-title { font-size: 2.5rem; }
+    .simple-table { display: block; overflow-x: auto; }
+}

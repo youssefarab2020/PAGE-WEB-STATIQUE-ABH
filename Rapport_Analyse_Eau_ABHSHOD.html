@@ -1,0 +1,1529 @@
+<html>
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>Rapport d'Analyse des Ressources en Eau - ABHSHOD</title>
+	<link rel="icon" type="image/png" href="assets/abhshod_logo-v2.png">
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+	<link rel="stylesheet" href="style_Rapport_Eau.css">
+</head>
+
+<body>
+	<nav class="navbar">
+		<div class="nav-container">
+			<a href="#" class="nav-logo">
+				<img src="assets/abhshod_logo-v2.png" alt="Logo ABH">
+			</a>
+			<div class="nav-links">
+				<a href="#352427d3-80c3-8064-bef4-fb8280ca9da9" class="nav-link">Géographie</a>
+				<a href="#354427d3-80c3-801c-a3ea-feccd10b86c3" class="nav-link">Type</a>
+				<a href="#354427d3-80c3-80a4-a474-e2c64cd067f4" class="nav-link">Technique</a>
+				<a href="#358427d3-80c3-8014-9eb7-f47c3c2564d5" class="nav-link">Gestion</a>
+				<a href="#358427d3-80c3-8054-9770-d44d8c48764f" class="nav-link">Usage</a>
+				<a href="#358427d3-80c3-805a-98ea-dbc615d5da23" class="nav-link">Temps</a>
+			</div>
+		</div>
+	</nav>
+	<article id="352427d3-80c3-80aa-8600-e089eabdd8cb" class="page sans">
+		<header>
+			<h1 class="page-title" dir="auto">Rapport d'Analyse des Ressources en Eau - ABHSHOD</h1>
+			<p class="page-description" dir="auto"></p>
+		</header>
+		<hr/>
+		<div class="page-body">
+			<div style="display:contents" dir="auto">
+				<h3 id="352427d3-80c3-8018-bbe2-fb3fe6feb7bd" class="">Contexte et objectif du projet</h3>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="352427d3-80c3-800e-9c7a-dbd4b37114ed" class="">Ce projet s’inscrit dans le cadre de l’analyse des
+					données relatives aux points d’eau gérés par L’Agence du Bassin Hydraulique de Sakia El Hamra et
+					Oued Eddahab. Il vise à étudier la répartition géographique et les caractéristiques des ressources
+					en eau afin de mieux comprendre leur distribution et leur état.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="352427d3-80c3-80cb-b300-e8a18ce2646e" class="">Dans ce contexte, il est important de distinguer
+					deux types de points d’eau :</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<ul id="352427d3-80c3-8063-a88f-caa332cd709d" class="bulleted-list">
+					<li style="list-style-type:disc"><strong>Forage</strong> : ouvrage réalisé en profondeur pour capter
+						les nappes souterraines.</li>
+				</ul>
+			</div>
+			<div style="display:contents" dir="auto">
+				<ul id="352427d3-80c3-8007-83a9-f55ee2508b28" class="bulleted-list">
+					<li style="list-style-type:disc"><strong>Puits</strong> : excavation plus superficielle permettant
+						d’accéder à l’eau souterraine.</li>
+				</ul>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="352427d3-80c3-80c0-bf82-f8f440a90d63" class="">L’objectif principal de cette analyse est de
+					fournir une vision claire et synthétique de la situation des points d’eau, en mettant en évidence
+					les zones bien équipées ainsi que celles nécessitant des interventions.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<hr id="352427d3-80c3-8054-980d-ed4e6034fdc3" />
+			</div>
+			<div style="display:contents" dir="auto">
+				<h3 id="352427d3-80c3-8041-9785-f59f7455d55e" class="">Objectif de la phase</h3>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="352427d3-80c3-8027-8704-f9caabcc1ac3" class="">Transformer les données nettoyées et analysées en
+					visualisations claires afin de faciliter la compréhension, l’interprétation et la prise de décision.
+				</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="352427d3-80c3-8049-827f-c00d07bce01c" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="352427d3-80c3-8086-a30f-ef647a53f1af">
+								<th id="EgMN" class="simple-table-header-color simple-table-header"
+									style="width:353.5px">Phase d’analyse</th>
+								<th id="[d__" class="simple-table-header-color simple-table-header"
+									style="width:353.5px">Question principale</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="352427d3-80c3-807e-b3c1-f7c16ad85279">
+								<td id="EgMN" class="" style="width:353.5px"><strong>Géographie</strong></td>
+								<td id="[d__" class="" style="width:353.5px">Où se trouvent les points d’eau ?</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="352427d3-80c3-805f-a882-d1db48e374e4">
+								<td id="EgMN" class="" style="width:353.5px"><strong>Type</strong></td>
+								<td id="[d__" class="" style="width:353.5px">Quels types de points d’eau existent ?</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="352427d3-80c3-80f7-b4d4-d89a42853899">
+								<td id="EgMN" class="" style="width:353.5px"><strong>Technique</strong></td>
+								<td id="[d__" class="" style="width:353.5px">Quelle est la qualité et la performance
+									technique ?</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="352427d3-80c3-80de-9b43-c8eb33a52ec5">
+								<td id="EgMN" class="" style="width:353.5px"><strong>Gestion</strong></td>
+								<td id="[d__" class="" style="width:353.5px">Sont-ils autorisés, équipés et protégés ?
+								</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="352427d3-80c3-80a1-aabb-d4527873c2fd">
+								<td id="EgMN" class="" style="width:353.5px"><strong>Usage</strong></td>
+								<td id="[d__" class="" style="width:353.5px">Comment l’eau est-elle utilisée ?</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="352427d3-80c3-80a2-ab8d-c01a4363b112">
+								<td id="EgMN" class="" style="width:353.5px"><strong>Temps</strong></td>
+								<td id="[d__" class="" style="width:353.5px">Comment la situation a-t-elle évolué dans
+									le temps ?</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h1 id="352427d3-80c3-8064-bef4-fb8280ca9da9" class=""><strong>1-Analyse géographique</strong></h1>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-8028-865e-e73d270674e1" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8006-b71c-fc98f15a0d3d">
+								<th id="~Y=d" class="simple-table-header-color simple-table-header">Province</th>
+								<th id="`QNq" class="simple-table-header-color simple-table-header">communes</th>
+								<th id="pMmQ" class="simple-table-header-color simple-table-header">forage</th>
+								<th id="qgyq" class="simple-table-header-color simple-table-header">puit</th>
+								<th id="z]jL" class="simple-table-header-color simple-table-header">total</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-800f-ac17-fd797fb8d3c5">
+								<td id="~Y=d" class="">OUED EDDAHAB</td>
+								<td id="`QNq" class="">4</td>
+								<td id="pMmQ" class="">119</td>
+								<td id="qgyq" class="">19</td>
+								<td id="z]jL" class="">138</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80e4-a75a-f837d01710b0">
+								<td id="~Y=d" class="">AOUSSERD</td>
+								<td id="`QNq" class="">2</td>
+								<td id="pMmQ" class="">16</td>
+								<td id="qgyq" class="">41</td>
+								<td id="z]jL" class="">57</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-808d-a7cf-e0a14e75c156">
+								<td id="~Y=d" class="">TANTAN</td>
+								<td id="`QNq" class="">4</td>
+								<td id="pMmQ" class="">17</td>
+								<td id="qgyq" class="">21</td>
+								<td id="z]jL" class="">38</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-809c-844b-e38666e44e23">
+								<td id="~Y=d" class="">LAAYOUNE</td>
+								<td id="`QNq" class="">4</td>
+								<td id="pMmQ" class="">14</td>
+								<td id="qgyq" class="">16</td>
+								<td id="z]jL" class="">30</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-804b-a847-d031700d9bf3">
+								<td id="~Y=d" class="">BOUJDOUR</td>
+								<td id="`QNq" class="">3</td>
+								<td id="pMmQ" class="">12</td>
+								<td id="qgyq" class="">11</td>
+								<td id="z]jL" class="">23</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8097-964d-fc10877aef18">
+								<td id="~Y=d" class="">ES-SMARA</td>
+								<td id="`QNq" class="">4</td>
+								<td id="pMmQ" class="">15</td>
+								<td id="qgyq" class="">8</td>
+								<td id="z]jL" class="">23</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8020-9b89-eb3651b7be55">
+								<td id="~Y=d" class="">TARFAYA</td>
+								<td id="`QNq" class="">2</td>
+								<td id="pMmQ" class="">2</td>
+								<td id="qgyq" class="">16</td>
+								<td id="z]jL" class="">18</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="354427d3-80c3-808b-b92d-feadcbedc310" class="image"><a href="assets/c1.png"><img
+							style="width:703.984375px" src="assets/c1.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80f8-9a7a-fe9af4384a94" class="">La répartition des points d’eau montre une
+					<strong>forte concentration géographique inégale</strong> entre les provinces étudiées.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-809a-9536-c1fb9d820837" class="">La province de <strong>Oued Eddahab domine
+						largement</strong> avec <strong>138 points d’eau</strong>, représentant la zone la mieux équipée
+					du territoire. Elle est suivie par <strong>Aousserd avec 57 points</strong>, puis <strong>Tantan
+						avec 38 points</strong> et <strong>Laâyoune avec 30 points</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80e4-8bfd-cdaa9e446118" class="">Les provinces de <strong>Es-Smara</strong> et
+					<strong>Boujdour</strong> présentent un niveau intermédiaire avec <strong>23 points d’eau
+						chacune</strong>, tandis que <strong>Tarfaya est la province la moins équipée</strong> avec
+					seulement <strong>18 points d’eau</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<hr id="354427d3-80c3-809a-a2e0-dd6cd65ed5a3" />
+			</div>
+			<div style="display:contents" dir="auto">
+				<h1 id="354427d3-80c3-801c-a3ea-feccd10b86c3" class="">2-<strong>Analyse Type</strong></h1>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-8007-8484-fbe0afbcfc38" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80dd-adee-d6f552bdec4c">
+								<th id="fntI" class="simple-table-header-color simple-table-header"
+									style="width:235.66666666666666px">Type</th>
+								<th id="qIwL" class="simple-table-header-color simple-table-header"
+									style="width:235.66666666666666px">nombre</th>
+								<th id="T{^i" class="simple-table-header-color simple-table-header"
+									style="width:235.66666666666666px">profondeur moyenne</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8061-82d7-c852924b5e6b">
+								<td id="fntI" class="" style="width:235.66666666666666px">FORAGE</td>
+								<td id="qIwL" class="" style="width:235.66666666666666px">195</td>
+								<td id="T{^i" class="" style="width:235.66666666666666px">315.77 m</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8086-b739-e82898c80ebf">
+								<td id="fntI" class="" style="width:235.66666666666666px">PUIT</td>
+								<td id="qIwL" class="" style="width:235.66666666666666px">132</td>
+								<td id="T{^i" class="" style="width:235.66666666666666px">27.90 m</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="354427d3-80c3-8000-835f-ffb4017fd353" class="image"><a href="assets/c2.png"><img
+							style="width:372.984375px" src="assets/c2.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80e7-8cf2-f22fd9307aa5" class="">La répartition des types de points d’eau montre
+					une prédominance des <strong>forages avec 195 points (≈ 59.6%)</strong>, par rapport aux
+					<strong>puits avec 132 points (≈ 40.4%)</strong>. Cette distribution indique une utilisation plus
+					importante des infrastructures hydrauliques profondes (forages), tandis que les puits traditionnels
+					restent encore significativement présents dans la zone étudiée. </p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<hr id="354427d3-80c3-8095-9a3d-fcff6f1fa2f6" />
+			</div>
+			<div style="display:contents" dir="auto">
+				<h1 id="354427d3-80c3-80a4-a474-e2c64cd067f4" class="">3<strong>-Analyse Technique</strong></h1>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h2 id="354427d3-80c3-8099-be58-c4df4762f226" class=""> 1-Introduction</h2>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8083-ad9c-f13e7a2c78aa" class="">Dans cette partie, nous allons analyser les
+					caractéristiques techniques des points d’eau afin d’évaluer leur qualité, leur performance et leur
+					efficacité.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80cc-8f58-f669680d8a9f" class="">Cette analyse permet de mieux comprendre l’état
+					réel des ressources en eau, au-delà de leur simple localisation géographique.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h2 id="354427d3-80c3-8040-8f04-dd4443338e27" class=""> 2-Structure de l’analyse</h2>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-802c-ae99-daae36f0eaef" class="">Afin de faciliter la lecture et l’interprétation
+					des résultats, l’analyse technique est divisée en <strong>5 sous-parties principales</strong> :</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h3 id="354427d3-80c3-80d2-b985-f7007f97a072" class="">1. Analyse de la profondeur des ouvrages par
+					commune</h3>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8012-8433-e21fad996a43" class="">Étude de la variation du niveau de profondeur des
+					points d’eau selon les communes afin d’identifier les zones nécessitant des forages plus profonds et
+					coûteux.</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-8033-9b5f-ea79fc4c7cfa" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8056-bbb4-e972178b6641">
+								<th id="eRr@" class="simple-table-header-color simple-table-header">Commune</th>
+								<th id="gMcM" class="simple-table-header-color simple-table-header">Profondeur moyenne
+									(m)</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-802d-be96-d1d584b63e6c">
+								<td id="eRr@" class="">GELTAT ZAMOUR</td>
+								<td id="gMcM" class="">1545.00</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8079-91a8-f9d45e47088f">
+								<td id="eRr@" class="">DCHEIRA</td>
+								<td id="gMcM" class="">580.50</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80fa-ab60-f1e9f569b1d8">
+								<td id="eRr@" class="">JRIFIA</td>
+								<td id="gMcM" class="">501.93</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8044-8ded-f6b3ff32ee20">
+								<td id="eRr@" class="">DAKHLA</td>
+								<td id="gMcM" class="">480.88</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80e1-8c42-ef82f9cf81de">
+								<td id="eRr@" class="">EL ARGOUB</td>
+								<td id="gMcM" class="">380.52</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80ad-ae9d-c18719012cfd">
+								<td id="eRr@" class="">BIR GANDOUZ</td>
+								<td id="gMcM" class="">212.92</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80e5-ac2f-eee5c9b93b87">
+								<td id="eRr@" class="">HAOUZA</td>
+								<td id="gMcM" class="">123.25</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80fe-8f9c-e93807e2f241">
+								<td id="eRr@" class="">BIR ANZARANE</td>
+								<td id="gMcM" class="">119.14</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80f4-a485-d3194cf8e756">
+								<td id="eRr@" class="">SIDI AHMAD LAAROUSSI</td>
+								<td id="gMcM" class="">93.00</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80a0-b423-e269539e2f8a">
+								<td id="eRr@" class="">CHBIKA</td>
+								<td id="gMcM" class="">92.43</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-805c-a500-ff665ed59252">
+								<td id="eRr@" class="">ELOUATYA</td>
+								<td id="gMcM" class="">91.00</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8081-a2cc-c2628301624a">
+								<td id="eRr@" class="">IMLILI</td>
+								<td id="gMcM" class="">67.07</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80e0-8c85-f9dabfec0377">
+								<td id="eRr@" class="">ELMARSA</td>
+								<td id="gMcM" class="">59.00</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80e6-a562-f7e677ae6754">
+								<td id="eRr@" class="">ABTTIH</td>
+								<td id="gMcM" class="">54.91</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80e8-9944-e548b20d3b00">
+								<td id="eRr@" class="">JIDIRIA</td>
+								<td id="gMcM" class="">47.22</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8075-9f61-c9ad1d578174">
+								<td id="eRr@" class="">LEMSSID</td>
+								<td id="gMcM" class="">40.00</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80d8-bba8-d9dde1b7fed7">
+								<td id="eRr@" class="">FOM ELOUAD</td>
+								<td id="gMcM" class="">35.67</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80d0-8626-fa228f22cee4">
+								<td id="eRr@" class="">AOUSSERD</td>
+								<td id="gMcM" class="">34.67</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8017-9bdf-ef04197c84ca">
+								<td id="eRr@" class="">BOUCRAA</td>
+								<td id="gMcM" class="">27.67</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8028-801a-d94d5cb33a88">
+								<td id="eRr@" class="">TARFAYA</td>
+								<td id="gMcM" class="">19.31</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8064-8c0c-c0b8ad744323">
+								<td id="eRr@" class="">DAOURA</td>
+								<td id="gMcM" class="">17.25</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8029-990e-cc9f6bb3d0a0">
+								<td id="eRr@" class="">M&#x27;SSEYED</td>
+								<td id="gMcM" class="">15.73</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8014-9c98-cdc8623fba4c" class="">Les résultats montrent une <strong>forte
+						hétérogénéité dans la profondeur moyenne des ouvrages selon les communes</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8069-8aed-e9886cfce1fd" class="">La commune de <strong>GELTAT ZAMOUR</strong>
+					présente la profondeur moyenne la plus élevée avec environ <strong>1545 m</strong>, ce qui indique
+					des forages très profonds et potentiellement coûteux. Elle est suivie par <strong>DCHEIRA (580,50
+						m)</strong>, <strong>JRIFIA (501,93 m)</strong> et <strong>DAKHLA (480,88 m)</strong>, qui
+					restent également des zones nécessitant des ouvrages profonds.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80ce-88bb-d1f1d9dc19ed" class="">À l’inverse, certaines communes comme
+					<strong>TARFAYA (19,31 m)</strong>, <strong>DAOURA (17,25 m)</strong> et <strong>M&#x27;SSEYED
+						(15,73 m)</strong> présentent des profondeurs beaucoup plus faibles, indiquant des points d’eau
+					superficiels et plus accessibles.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h3 id="354427d3-80c3-807b-bab3-fc0cbba59bb3" class="">2. Accessibilité de la nappe phréatique par
+					commune (piézométrie)</h3>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80e7-8f1b-fd957ce5f4f3" class="">Analyse de la profondeur du niveau d’eau
+					souterrain afin d’évaluer la facilité d’accès à la ressource en eau pour chaque commune.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8098-a0d3-d2bc88106263" class="">Tableau : Distance moyenne de la nappe phréatique
+					par commune</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-8030-80bc-c178f8004aa5" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80b7-af06-e9cc20c550e7">
+								<th id="P?xP" class="simple-table-header-color simple-table-header">Commune</th>
+								<th id="]j&lt;z" class="simple-table-header-color simple-table-header">Piézométrie
+									moyenne (m)</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80fa-bc83-ed805b621542">
+								<td id="P?xP" class="">TARFAYA</td>
+								<td id="]j&lt;z" class="">9.57</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-802a-8e5f-f32d6eea877c">
+								<td id="P?xP" class="">DAOURA</td>
+								<td id="]j&lt;z" class="">10.88</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80ab-91ed-d6ae233621c2">
+								<td id="P?xP" class="">ELMARSA</td>
+								<td id="]j&lt;z" class="">11.20</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8058-a69c-e2f3d97345e5">
+								<td id="P?xP" class="">M&#x27;SSEYED</td>
+								<td id="]j&lt;z" class="">11.83</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80a9-9002-f36e39396bbb">
+								<td id="P?xP" class="">HAOUZA</td>
+								<td id="]j&lt;z" class="">12.06</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8085-9e1e-c73160a70d56">
+								<td id="P?xP" class="">JIDIRIA</td>
+								<td id="]j&lt;z" class="">13.82</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-801a-9b6b-e5262862e2ea">
+								<td id="P?xP" class="">AMGALA</td>
+								<td id="]j&lt;z" class="">13.95</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80bc-86e2-ebdf1623ef85">
+								<td id="P?xP" class="">SIDI AHMAD LAAROUSSI</td>
+								<td id="]j&lt;z" class="">13.95</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80d8-a389-dbd72d4c72cd">
+								<td id="P?xP" class="">ABTTIH</td>
+								<td id="]j&lt;z" class="">14.88</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8039-9952-cd88ea71e8ae">
+								<td id="P?xP" class="">BOUCRAA</td>
+								<td id="]j&lt;z" class="">15.62</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80ec-aa2d-f1a8d0c8290d">
+								<td id="P?xP" class="">CHBIKA</td>
+								<td id="]j&lt;z" class="">16.19</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-803a-88bd-ca410666bc75">
+								<td id="P?xP" class="">FOM ELOUAD</td>
+								<td id="]j&lt;z" class="">17.37</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-805b-9414-d82cccfe144e">
+								<td id="P?xP" class="">AOUSSERD</td>
+								<td id="]j&lt;z" class="">18.10</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8053-a4ac-ce0b99922571">
+								<td id="P?xP" class="">JRIFIA</td>
+								<td id="]j&lt;z" class="">19.28</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80d6-8b44-d4443a6ccb60">
+								<td id="P?xP" class="">BIR GANDOUZ</td>
+								<td id="]j&lt;z" class="">21.01</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80d8-b2f1-e210e1a42d4a">
+								<td id="P?xP" class="">LEMSSID</td>
+								<td id="]j&lt;z" class="">21.25</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8088-81cc-f3ec8065e3f6">
+								<td id="P?xP" class="">IMLILI</td>
+								<td id="]j&lt;z" class="">21.79</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80c7-b81a-c37a26a7ca0d">
+								<td id="P?xP" class="">DCHEIRA</td>
+								<td id="]j&lt;z" class="">21.82</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8083-82bb-cc9ce7307185">
+								<td id="P?xP" class="">EL ARGOUB</td>
+								<td id="]j&lt;z" class="">23.37</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8034-bf80-dbf0d9596a58">
+								<td id="P?xP" class="">GELTAT ZAMOUR</td>
+								<td id="]j&lt;z" class="">41.00</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8061-8170-d6c9e2b281c1">
+								<td id="P?xP" class="">BIR ANZARANE</td>
+								<td id="]j&lt;z" class="">44.31</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="354427d3-80c3-80dd-b18b-f46ee12b1b63" class="image"><a href="assets/c4.png"><img
+							style="width:703.96875px" src="assets/c4.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80b9-93d2-fce0416f85dd" class="">Les résultats montrent une <strong>forte
+						variabilité de l’accessibilité à la nappe phréatique selon les communes</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8012-8407-ec0b16ccd647" class="">Les communes de <strong>Tarfaya (9.57 m)</strong>,
+					<strong>Daoura (10.88 m)</strong> et <strong>El Marsa (11.20 m)</strong> présentent les niveaux
+					piézométriques les plus faibles, ce qui indique une <strong>accessibilité facile à la ressource en
+						eau</strong>. Dans ces zones, les eaux souterraines sont relativement proches de la surface,
+					réduisant ainsi les coûts de forage.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80bb-80b6-c3b65776246d" class="">À l’inverse, certaines communes comme
+					<strong>Geltat Zammour (41 m)</strong> et <strong>Bir Anzarane (44.31 m)</strong> affichent des
+					niveaux très élevés, ce qui traduit une <strong>grande profondeur de la nappe et une accessibilité
+						difficile</strong>, nécessitant des forages plus coûteux et techniques.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80cf-8cb2-e6aeda55a0fa" class="">Les autres communes se situent dans une
+					<strong>zone intermédiaire</strong>, avec une accessibilité modérée.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h3 id="354427d3-80c3-8087-9a02-ca5f432361f4" class="">3. Qualité chimique de l’eau</h3>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80da-8304-d1f6831b28cf" class="">Analyse du pH et de la conductivité afin d’évaluer
+					la qualité et la salinité de l’eau.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80db-8fe9-ca70dc47894d" class="">Tableau : Répartition du pH par province</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-80f5-8d62-df026702e05e" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-802b-a02c-ff0e389e757c">
+								<th id="vDBR" class="simple-table-header-color simple-table-header">Province</th>
+								<th id="QTOP" class="simple-table-header-color simple-table-header">acide</th>
+								<th id="in~l" class="simple-table-header-color simple-table-header">alcalin</th>
+								<th id="wro~" class="simple-table-header-color simple-table-header">neutre</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80bd-b31c-fb09802b3aaf">
+								<td id="vDBR" class="">AOUSSERD</td>
+								<td id="QTOP" class="">0</td>
+								<td id="in~l" class="">7</td>
+								<td id="wro~" class="">50</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8069-8982-f1a8aba53fde">
+								<td id="vDBR" class="">BOUJDOUR</td>
+								<td id="QTOP" class="">0</td>
+								<td id="in~l" class="">2</td>
+								<td id="wro~" class="">21</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8091-805d-e10ac0d92b16">
+								<td id="vDBR" class="">ES-SMARA</td>
+								<td id="QTOP" class="">0</td>
+								<td id="in~l" class="">0</td>
+								<td id="wro~" class="">23</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8009-bd0a-fcea7f163ecb">
+								<td id="vDBR" class="">LAAYOUNE</td>
+								<td id="QTOP" class="">1</td>
+								<td id="in~l" class="">0</td>
+								<td id="wro~" class="">29</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80a3-b551-edda495f2ad7">
+								<td id="vDBR" class="">OUED EDDAHAB</td>
+								<td id="QTOP" class="">0</td>
+								<td id="in~l" class="">0</td>
+								<td id="wro~" class="">138</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8042-924a-c9921bc9e023">
+								<td id="vDBR" class="">TANTAN</td>
+								<td id="QTOP" class="">0</td>
+								<td id="in~l" class="">0</td>
+								<td id="wro~" class="">38</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8058-bcc0-e7035801d6a6">
+								<td id="vDBR" class="">TARFAYA</td>
+								<td id="QTOP" class="">0</td>
+								<td id="in~l" class="">0</td>
+								<td id="wro~" class="">18</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="354427d3-80c3-800a-bb6e-f5dd962ae2ab" class="image"><a href="assets/c5.png"><img
+							style="width:703.984375px" src="assets/c5.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80cd-9964-c597ca7abfbc" class="">Les résultats montrent que la <strong>qualité
+						chimique de l’eau est globalement favorable</strong> dans la majorité des provinces étudiées.
+				</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80c9-b222-e2ce35ad9175" class="">La plupart des points d’eau présentent un
+					<strong>pH neutre</strong>, notamment dans des provinces comme <strong>Oued Eddahab (138 points
+						neutres)</strong>, <strong>Tantan (38)</strong> et <strong>Es-Smara (23)</strong>, ce qui
+					indique une <strong>bonne qualité générale de l’eau</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80ff-8c6c-f4300366253b" class="">Cependant, certaines provinces présentent des cas
+					isolés de déséquilibre chimique :</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<ul id="354427d3-80c3-8090-bb1b-c61860c960f2" class="bulleted-list">
+					<li style="list-style-type:disc"><strong>Aousserd</strong> enregistre plusieurs points
+						<strong>alcalins (7)</strong>, ce qui peut indiquer une présence élevée de minéraux ou de sels.
+					</li>
+				</ul>
+			</div>
+			<div style="display:contents" dir="auto">
+				<ul id="354427d3-80c3-80af-b78e-d1248a15b875" class="bulleted-list">
+					<li style="list-style-type:disc"><strong>Boujdour</strong> présente quelques cas alcalins également.
+					</li>
+				</ul>
+			</div>
+			<div style="display:contents" dir="auto">
+				<ul id="354427d3-80c3-8076-8724-fcd2a07631c1" class="bulleted-list">
+					<li style="list-style-type:disc"><strong>Laâyoune</strong> contient un cas <strong>acide</strong>,
+						ce qui peut nécessiter une surveillance.</li>
+				</ul>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8019-b46c-e3fa5d00da7e" class="">-Tableau : Répartition de la conductivité par
+					province</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-8027-95ae-eba71b092dc8" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8092-947b-c2c34318cba5">
+								<th id="fDlo" class="simple-table-header-color simple-table-header">Province</th>
+								<th id="Jzwm" class="simple-table-header-color simple-table-header">faible</th>
+								<th id="M{[j" class="simple-table-header-color simple-table-header">moyenne</th>
+								<th id="qxTc" class="simple-table-header-color simple-table-header">élevée</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8087-862b-ccb95e7b4a57">
+								<td id="fDlo" class="">AOUSSERD</td>
+								<td id="Jzwm" class="">9</td>
+								<td id="M{[j" class="">45</td>
+								<td id="qxTc" class="">3</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8007-beb5-cd91916fcec3">
+								<td id="fDlo" class="">BOUJDOUR</td>
+								<td id="Jzwm" class="">2</td>
+								<td id="M{[j" class="">19</td>
+								<td id="qxTc" class="">2</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80b0-b78c-ed57773707a0">
+								<td id="fDlo" class="">ES-SMARA</td>
+								<td id="Jzwm" class="">5</td>
+								<td id="M{[j" class="">18</td>
+								<td id="qxTc" class="">0</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80f1-8263-e772d88a1ebe">
+								<td id="fDlo" class="">LAAYOUNE</td>
+								<td id="Jzwm" class="">11</td>
+								<td id="M{[j" class="">14</td>
+								<td id="qxTc" class="">5</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8031-8966-de326d3304eb">
+								<td id="fDlo" class="">OUED EDDAHAB</td>
+								<td id="Jzwm" class="">53</td>
+								<td id="M{[j" class="">77</td>
+								<td id="qxTc" class="">8</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80e0-aacf-ed411fdec3fa">
+								<td id="fDlo" class="">TANTAN</td>
+								<td id="Jzwm" class="">4</td>
+								<td id="M{[j" class="">27</td>
+								<td id="qxTc" class="">7</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8009-aa95-f3ddfb73377f">
+								<td id="fDlo" class="">TARFAYA</td>
+								<td id="Jzwm" class="">0</td>
+								<td id="M{[j" class="">10</td>
+								<td id="qxTc" class="">8</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="354427d3-80c3-8039-a4a5-cb3e289502bb" class="image"><a href="assets/c6.png"><img
+							style="width:703.984375px" src="assets/c6.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80a0-8883-edb5fe3d1b82" class="">Les résultats montrent une <strong>variabilité
+						importante de la qualité chimique de l’eau (conductivité) selon les provinces</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-807d-a67f-f0e7fab5e406" class="">La province de <strong>Oued Eddahab</strong>
+					présente le plus grand nombre de points d’eau, avec une majorité de valeurs <strong>faibles
+						(53)</strong> et <strong>moyennes (77)</strong>, ce qui indique une <strong>qualité globalement
+						acceptable mais hétérogène</strong>, avec quelques cas de conductivité élevée (8).</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-805f-98e1-ed74a8a11007" class="">La province d’<strong>Aousserd</strong> affiche
+					principalement des valeurs <strong>moyennes (45)</strong>, ce qui suggère une eau généralement
+					correcte mais nécessitant une surveillance.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80d3-bc5f-f88fbd7a15e6" class="">Les provinces comme <strong>Es-Smara</strong>
+					présentent une situation plus favorable avec <strong>aucune conductivité élevée</strong>, ce qui
+					indique une <strong>bonne qualité globale de l’eau</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-800f-9c1d-ce1dce5335df" class="">En revanche, <strong>Tarfaya</strong> montre une
+					situation plus préoccupante avec <strong>8 cas de conductivité élevée</strong>, indiquant une
+					<strong>salinité importante de l’eau</strong> dans certaines zones.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h3 id="354427d3-80c3-8053-8cf8-fed21217beda" class="">4. Température de l’eau selon le type
+					d’ouvrage et la province</h3>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8055-8c6d-f1d82cf6d59c" class="">Analyse de la température moyenne de l’eau pour
+					les forages et les puits dans chaque province afin d’identifier les différences liées à la
+					profondeur et aux conditions naturelles.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80af-b7cc-f42b173968f2" class="">Tableau : Température moyenne de l’eau par
+					province et type d’ouvrage</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-8044-8abb-cdf43e1c8b58" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-805a-a895-df42012c7adc">
+								<th id="x]cm" class="simple-table-header-color simple-table-header">Province</th>
+								<th id="ddIm" class="simple-table-header-color simple-table-header">FORAGE (°C)</th>
+								<th id="lCKg" class="simple-table-header-color simple-table-header">PUIT (°C)</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80d0-86eb-dbcb40381623">
+								<td id="x]cm" class="">AOUSSERD</td>
+								<td id="ddIm" class="">26.79</td>
+								<td id="lCKg" class="">27.04</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-806c-9799-d5685b7d9bb5">
+								<td id="x]cm" class="">BOUJDOUR</td>
+								<td id="ddIm" class="">41.86</td>
+								<td id="lCKg" class="">24.74</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80bd-8342-e7a09f286c61">
+								<td id="x]cm" class="">ES-SMARA</td>
+								<td id="ddIm" class="">25.72</td>
+								<td id="lCKg" class="">23.60</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8017-acde-d652dde39a10">
+								<td id="x]cm" class="">LAAYOUNE</td>
+								<td id="ddIm" class="">25.83</td>
+								<td id="lCKg" class="">24.23</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8046-8976-e84a5ab7c4e5">
+								<td id="x]cm" class="">OUED EDDAHAB</td>
+								<td id="ddIm" class="">27.05</td>
+								<td id="lCKg" class="">24.59</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-803f-b1c3-e1e76f1358f6">
+								<td id="x]cm" class="">TANTAN</td>
+								<td id="ddIm" class="">24.16</td>
+								<td id="lCKg" class="">23.87</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80bb-9815-dede82e4b271">
+								<td id="x]cm" class="">TARFAYA</td>
+								<td id="ddIm" class="">24.96</td>
+								<td id="lCKg" class="">24.46</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="354427d3-80c3-80dc-a226-f4048ff762ba" class="image"><a href="assets/c7.png"><img
+							style="width:703.96875px" src="assets/c7.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-803e-bf0f-fe234ae4037f" class="">Les résultats montrent une <strong>différence
+						globale de température entre les forages et les puits selon les provinces</strong>, avec des
+					comportements parfois contrastés.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8097-a834-d99e27a33c18" class="">Dans la majorité des provinces (Es-Smara,
+					Laâyoune, Oued Eddahab, Tantan et Tarfaya), les <strong>forages présentent des températures
+						légèrement plus élevées que les puits</strong>, ce qui est cohérent avec leur <strong>plus
+						grande profondeur</strong> et l’influence géothermique naturelle.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80af-a759-fd0e8c393d8d" class="">Cependant, une exception importante est observée à
+					<strong>Aousserd</strong>, où les puits affichent une température légèrement supérieure aux forages,
+					ce qui peut indiquer des conditions locales particulières ou une faible différence de profondeur.
+				</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80cd-a2f4-cf58fa866419" class="">La province de <strong>Boujdour</strong> se
+					distingue clairement avec une température très élevée dans les forages (<strong>41.86°C</strong>),
+					ce qui peut refléter des conditions géologiques spécifiques ou une profondeur importante des
+					ouvrages.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<h3 id="354427d3-80c3-8074-85c1-c5a9536176b8" class="">5. État de protection et gestion des points
+					d’eau</h3>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-809e-a1e4-da6de680dc13" class="">Évaluation du niveau de protection des
+					infrastructures hydrauliques et de leur répartition afin d’analyser la qualité de gestion des
+					ressources en eau.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-808f-935b-fe6a50c79410" class="">Tableau : Protection des points d’eau par province
+				</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="354427d3-80c3-803c-a7ed-f9e6f1bfad8c" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8001-808e-f7e6d1812cc4">
+								<th id="\hWU" class="simple-table-header-color simple-table-header">Province</th>
+								<th id="vj^=" class="simple-table-header-color simple-table-header">NON</th>
+								<th id="[lI=" class="simple-table-header-color simple-table-header">OUI</th>
+								<th id="MK{G" class="simple-table-header-color simple-table-header">Total</th>
+								<th id="bKSB" class="simple-table-header-color simple-table-header">OUI %</th>
+								<th id="V~Iy" class="simple-table-header-color simple-table-header">NON %</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8048-abd4-d12608e73b6f">
+								<td id="\hWU" class="">AOUSSERD</td>
+								<td id="vj^=" class="">26</td>
+								<td id="[lI=" class="">31</td>
+								<td id="MK{G" class="">57</td>
+								<td id="bKSB" class="">54.39</td>
+								<td id="V~Iy" class="">45.61</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-806f-9c31-e6c467bd956b">
+								<td id="\hWU" class="">BOUJDOUR</td>
+								<td id="vj^=" class="">16</td>
+								<td id="[lI=" class="">7</td>
+								<td id="MK{G" class="">23</td>
+								<td id="bKSB" class="">30.43</td>
+								<td id="V~Iy" class="">69.57</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8043-b132-dc1cb3312a74">
+								<td id="\hWU" class="">ES-SMARA</td>
+								<td id="vj^=" class="">10</td>
+								<td id="[lI=" class="">13</td>
+								<td id="MK{G" class="">23</td>
+								<td id="bKSB" class="">56.52</td>
+								<td id="V~Iy" class="">43.48</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8049-87dd-d2836697ac5c">
+								<td id="\hWU" class="">LAAYOUNE</td>
+								<td id="vj^=" class="">7</td>
+								<td id="[lI=" class="">23</td>
+								<td id="MK{G" class="">30</td>
+								<td id="bKSB" class="">76.67</td>
+								<td id="V~Iy" class="">23.33</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-80c8-9d88-c59cd567e0f6">
+								<td id="\hWU" class="">OUED EDDAHAB</td>
+								<td id="vj^=" class="">6</td>
+								<td id="[lI=" class="">132</td>
+								<td id="MK{G" class="">138</td>
+								<td id="bKSB" class="">95.65</td>
+								<td id="V~Iy" class="">4.35</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-8026-a2c7-db909e141145">
+								<td id="\hWU" class="">TANTAN</td>
+								<td id="vj^=" class="">25</td>
+								<td id="[lI=" class="">13</td>
+								<td id="MK{G" class="">38</td>
+								<td id="bKSB" class="">34.21</td>
+								<td id="V~Iy" class="">65.79</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="354427d3-80c3-804a-b33f-c1c1b419c693">
+								<td id="\hWU" class="">TARFAYA</td>
+								<td id="vj^=" class="">7</td>
+								<td id="[lI=" class="">11</td>
+								<td id="MK{G" class="">18</td>
+								<td id="bKSB" class="">61.11</td>
+								<td id="V~Iy" class="">38.89</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="354427d3-80c3-80ca-9e5d-eeb5b7d63b4e" class="image"><a href="assets/c8.png"><img
+							style="width:703.984375px" src="assets/c8.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8077-9bc0-e3afb8ef9797" class="">Les résultats montrent une <strong>grande
+						disparité dans le niveau de protection des points d’eau selon les provinces</strong>.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80ad-8ff0-c19764aca2f0" class="">La province de <strong>Oued Eddahab</strong> se
+					distingue clairement avec un taux de protection très élevé (<strong>95.65%</strong>), ce qui indique
+					une <strong>gestion très efficace des infrastructures hydrauliques</strong> et une forte
+					sécurisation des ressources en eau.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-80a8-8001-ec43a24cd38a" class=""><strong>Laâyoune</strong> présente également une
+					bonne performance avec <strong>76.67% de points d’eau protégés</strong>, ce qui reflète une gestion
+					relativement avancée.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-8077-a2f2-fe9b37f9352d" class="">En revanche, certaines provinces montrent des
+					situations plus faibles :</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<ul id="354427d3-80c3-80e9-8fcd-c1d36c4f298d" class="bulleted-list">
+					<li style="list-style-type:disc"><strong>Boujdour (30.43% protégé)</strong> → niveau de protection
+						faible </li>
+				</ul>
+			</div>
+			<div style="display:contents" dir="auto">
+				<ul id="354427d3-80c3-8083-a9a4-d2e7045e67ce" class="bulleted-list">
+					<li style="list-style-type:disc"><strong>Tantan (34.21%)</strong> → protection insuffisante </li>
+				</ul>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="354427d3-80c3-806e-9778-f00d61d1ca71" class="">Les provinces comme <strong>Aousserd, Es-Smara et
+						Tarfaya</strong> se situent dans une <strong>zone intermédiaire</strong>, avec une répartition
+					équilibrée entre points protégés et non protégés.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<hr id="358427d3-80c3-80de-b97c-f8d0d3e279b8" />
+			</div>
+			<div style="display:contents" dir="auto">
+				<h1 id="358427d3-80c3-8014-9eb7-f47c3c2564d5" class=""><strong>4-Analyse Gestion</strong></h1>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80fa-8342-f3c3bf16df14" class="">Répartition de l’autorisation et de l’équipement
+					des points d’eau :</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<div id="358427d3-80c3-80e7-8f51-ebee07b024a7" class="column-list">
+					<div style="display:contents" dir="auto">
+						<div id="358427d3-80c3-8091-baac-c947dac2086d" style="width:50%" class="column">
+							<div style="display:contents" dir="ltr">
+								<table id="358427d3-80c3-80a1-a2bd-f199d6736ec0" class="simple-table">
+									<thead class="simple-table-header">
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-8017-861e-e64f30146956">
+												<th id="Vetm" class="simple-table-header-color simple-table-header">
+													Equipé</th>
+												<th id="v;~X" class="simple-table-header-color simple-table-header">
+													Nombre</th>
+											</tr>
+										</div>
+									</thead>
+									<tbody>
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-8017-af2c-f94a2713f49a">
+												<td id="Vetm" class="">NON</td>
+												<td id="v;~X" class="">193</td>
+											</tr>
+										</div>
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-800a-8250-d849d0489fa0">
+												<td id="Vetm" class="">OUI</td>
+												<td id="v;~X" class="">109</td>
+											</tr>
+										</div>
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-80a0-9d1e-f63de6e743ad">
+												<td id="Vetm" class="">NEANT</td>
+												<td id="v;~X" class="">25</td>
+											</tr>
+										</div>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+					<div style="display:contents" dir="auto">
+						<div id="358427d3-80c3-8079-9d0d-c451e6289eb4" style="width:50%" class="column">
+							<div style="display:contents" dir="ltr">
+								<table id="358427d3-80c3-808c-9258-c7ee9a222052" class="simple-table">
+									<thead class="simple-table-header">
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-801e-aa31-d3ccd6b76eaa">
+												<th id="NDad" class="simple-table-header-color simple-table-header">
+													Autorisation</th>
+												<th id="{nQ}" class="simple-table-header-color simple-table-header">
+													Nombre</th>
+											</tr>
+										</div>
+									</thead>
+									<tbody>
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-8075-979c-d803b7bdfeea">
+												<td id="NDad" class="">OUI</td>
+												<td id="{nQ}" class="">179</td>
+											</tr>
+										</div>
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-8018-8aa4-fb23236e5101">
+												<td id="NDad" class="">NON</td>
+												<td id="{nQ}" class="">105</td>
+											</tr>
+										</div>
+										<div style="display:contents" dir="ltr">
+											<tr id="358427d3-80c3-80a2-8d82-e094906c7ce8">
+												<td id="NDad" class="">NEANT</td>
+												<td id="{nQ}" class="">43</td>
+											</tr>
+										</div>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div style="display:contents" dir="auto">
+				<div id="358427d3-80c3-80f9-ba25-d1716cdf3dde" class="column-list">
+					<div style="display:contents" dir="auto">
+						<div id="358427d3-80c3-8041-bf7d-e8b3a7f3d1a7" style="width:50%" class="column">
+							<div style="display:contents" dir="ltr">
+								<figure id="358427d3-80c3-800c-9f18-c30c129bd969" class="image"><a href="assets/c9.png"><img
+											style="width:558.984375px" src="assets/c9.png" /></a></figure>
+							</div>
+						</div>
+					</div>
+					<div style="display:contents" dir="auto">
+						<div id="358427d3-80c3-80d5-932b-f34fc10921bf" style="width:50%" class="column">
+							<div style="display:contents" dir="ltr">
+								<figure id="358427d3-80c3-804b-a176-d6dc3f996dd9" class="image"><a href="assets/c10.png"><img
+											style="width:558.984375px" src="assets/c10.png" /></a></figure>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-804f-826a-c4f7be55b99a" class="">L’analyse montre un contraste clair entre
+					l’autorisation et l’équipement des points d’eau.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-807e-8819-e6330b02236c" class="">Bien que <strong>179 points soient
+						autorisés</strong>, seulement <strong>109 sont équipés</strong>, ce qui indique que tous les
+					points légaux ne sont pas nécessairement opérationnels.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-8070-9966-dbf731a3d38e" class="">Par ailleurs, <strong>193 points ne sont pas
+						équipés</strong>, un chiffre supérieur au nombre de points non autorisés (<strong>105</strong>),
+					ce qui révèle un déficit important en infrastructure plutôt qu’un problème uniquement administratif.
+				</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-802d-b48e-ed90baf252ed" class="">Les catégories <strong>NEANT</strong> restent
+					limitées (43 pour l’autorisation et 25 pour l’équipement), mais elles traduisent un manque
+					d’information qu’il faut prendre en compte.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-8032-98a7-ef7e88045605" class="">Globalement, ces résultats montrent que le
+					principal enjeu réside dans <strong>l’équipement des points d’eau</strong>, même lorsque
+					l’autorisation est présente.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<hr id="358427d3-80c3-8077-ab80-f5a78b3a9d16" />
+			</div>
+			<div style="display:contents" dir="auto">
+				<h1 id="358427d3-80c3-8054-9770-d44d8c48764f" class=""><strong>5-Analyse Usage</strong></h1>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80e7-9c80-f8a980cb185d" class="">Répartition de la population, du volume d’eau et
+					de la consommation par habitant selon les provinces:</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="358427d3-80c3-80d3-ad49-f601604dbb4e" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80b9-9d4f-d9ee24f9ae16">
+								<th id="LNmc" class="simple-table-header-color simple-table-header">Province</th>
+								<th id="b}It" class="simple-table-header-color simple-table-header">Population Totale
+								</th>
+								<th id="?lk:" class="simple-table-header-color simple-table-header">Volume Eau Total
+									(m³/an)</th>
+								<th id="H[&lt;Y" class="simple-table-header-color simple-table-header">Consommation par
+									Habitant</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80ac-85fa-c80025269022">
+								<td id="LNmc" class="">AOUSSERD</td>
+								<td id="b}It" class="">682789.52</td>
+								<td id="?lk:" class="">160984.0</td>
+								<td id="H[&lt;Y" class="">0.24</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80c1-ac76-d097e2b404f1">
+								<td id="LNmc" class="">BOUJDOUR</td>
+								<td id="b}It" class="">277967.12</td>
+								<td id="?lk:" class="">120264.0</td>
+								<td id="H[&lt;Y" class="">0.43</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8044-b4e9-c2dca9957865">
+								<td id="LNmc" class="">ES-SMARA</td>
+								<td id="b}It" class="">277967.12</td>
+								<td id="?lk:" class="">150192.0</td>
+								<td id="H[&lt;Y" class="">0.54</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80d4-ad1d-c09e794c091e">
+								<td id="LNmc" class="">LAAYOUNE</td>
+								<td id="b}It" class="">362565.81</td>
+								<td id="?lk:" class="">140384.0</td>
+								<td id="H[&lt;Y" class="">0.39</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-807a-91c0-fead17897c54">
+								<td id="LNmc" class="">OUED EDDAHAB</td>
+								<td id="b}It" class="">2749163.00</td>
+								<td id="?lk:" class="">1171506.0</td>
+								<td id="H[&lt;Y" class="">0.43</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80c5-ae8f-d652808b327f">
+								<td id="LNmc" class="">TANTAN</td>
+								<td id="b}It" class="">447264.50</td>
+								<td id="?lk:" class="">170504.0</td>
+								<td id="H[&lt;Y" class="">0.38</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8053-ae25-c0c339496815">
+								<td id="LNmc" class="">TARFAYA</td>
+								<td id="b}It" class="">202282.91</td>
+								<td id="?lk:" class="">20408.0</td>
+								<td id="H[&lt;Y" class="">0.10</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="358427d3-80c3-802e-8808-f2820fd13a47" class="image"><a href="assets/c11.png"><img
+							style="width:703.984375px" src="assets/c11.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80a3-9695-fb65573c77ab" class=""><strong>Analyse (résumée)</strong></p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80a9-90cc-d937f89adc0b" class="">Les données montrent des différences importantes
+					entre les provinces en termes de population, de volume d’eau et de consommation par habitant.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80eb-9d2d-c255b62180d6" class="">OUED EDDAHAB domine largement avec la population
+					et le volume d’eau les plus élevés, tandis que TARFAYA présente les valeurs les plus faibles,
+					surtout en consommation (0.10).</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-8073-a18a-fcd8e3a24f5d" class="">ES-SMARA se distingue par la consommation la plus
+					élevée par habitant (0.54), alors que les autres provinces restent dans une moyenne proche (0.38 à
+					0.43).</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-809d-befd-d8a7e7c36b2d" class="">Globalement, ces résultats indiquent que la
+					consommation d’eau dépend autant de la gestion des ressources que de la taille de la population.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<hr id="358427d3-80c3-8080-be75-fda40272cc0e" />
+			</div>
+			<div style="display:contents" dir="auto">
+				<h1 id="358427d3-80c3-805a-98ea-dbc615d5da23" class=""><strong>6-Analyse Temps</strong></h1>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-8036-9859-f497c99e37f8" class="">Évolution annuelle des opérations de creusement,
+					d’équipement et d’autorisation des points d’eau</p>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<table id="358427d3-80c3-8076-9145-f7e9453d92b8" class="simple-table">
+					<thead class="simple-table-header">
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80d7-ae94-f3c4b3cd8d9c">
+								<th id="YeY;" class="simple-table-header-color simple-table-header"
+									style="width:176.75px">Année</th>
+								<th id="wU]@" class="simple-table-header-color simple-table-header"
+									style="width:176.75px">Creusement</th>
+								<th id="~WSz" class="simple-table-header-color simple-table-header"
+									style="width:176.75px">Equipement</th>
+								<th id="{lXy" class="simple-table-header-color simple-table-header"
+									style="width:176.75px">Autorisation</th>
+							</tr>
+						</div>
+					</thead>
+					<tbody>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-801c-b164-fe95ce0aa869">
+								<td id="YeY;" class="" style="width:176.75px">2014</td>
+								<td id="wU]@" class="" style="width:176.75px">4</td>
+								<td id="~WSz" class="" style="width:176.75px">4</td>
+								<td id="{lXy" class="" style="width:176.75px">4</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80c3-982e-cfaa0e2a74b2">
+								<td id="YeY;" class="" style="width:176.75px">2015</td>
+								<td id="wU]@" class="" style="width:176.75px">8</td>
+								<td id="~WSz" class="" style="width:176.75px">10</td>
+								<td id="{lXy" class="" style="width:176.75px">11</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8054-9e0c-c51331145711">
+								<td id="YeY;" class="" style="width:176.75px">2016</td>
+								<td id="wU]@" class="" style="width:176.75px">6</td>
+								<td id="~WSz" class="" style="width:176.75px">3</td>
+								<td id="{lXy" class="" style="width:176.75px">3</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80c9-881a-dfb06c9898ef">
+								<td id="YeY;" class="" style="width:176.75px">2017</td>
+								<td id="wU]@" class="" style="width:176.75px">4</td>
+								<td id="~WSz" class="" style="width:176.75px">4</td>
+								<td id="{lXy" class="" style="width:176.75px">4</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8097-beee-cf5b278014d3">
+								<td id="YeY;" class="" style="width:176.75px">2018</td>
+								<td id="wU]@" class="" style="width:176.75px">1</td>
+								<td id="~WSz" class="" style="width:176.75px">5</td>
+								<td id="{lXy" class="" style="width:176.75px">5</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8048-94f4-db6df291282b">
+								<td id="YeY;" class="" style="width:176.75px">2019</td>
+								<td id="wU]@" class="" style="width:176.75px">3</td>
+								<td id="~WSz" class="" style="width:176.75px">4</td>
+								<td id="{lXy" class="" style="width:176.75px">4</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8006-90ee-e175c068bfba">
+								<td id="YeY;" class="" style="width:176.75px">2020</td>
+								<td id="wU]@" class="" style="width:176.75px">2</td>
+								<td id="~WSz" class="" style="width:176.75px">1</td>
+								<td id="{lXy" class="" style="width:176.75px">1</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8042-a8b6-debebd9d55ce">
+								<td id="YeY;" class="" style="width:176.75px">2021</td>
+								<td id="wU]@" class="" style="width:176.75px">0</td>
+								<td id="~WSz" class="" style="width:176.75px">3</td>
+								<td id="{lXy" class="" style="width:176.75px">3</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-80d9-b72e-f6117ff6253b">
+								<td id="YeY;" class="" style="width:176.75px">2022</td>
+								<td id="wU]@" class="" style="width:176.75px">1</td>
+								<td id="~WSz" class="" style="width:176.75px">2</td>
+								<td id="{lXy" class="" style="width:176.75px">2</td>
+							</tr>
+						</div>
+						<div style="display:contents" dir="ltr">
+							<tr id="358427d3-80c3-8077-8976-f55ddc2ebf8e">
+								<td id="YeY;" class="" style="width:176.75px">2024</td>
+								<td id="wU]@" class="" style="width:176.75px">0</td>
+								<td id="~WSz" class="" style="width:176.75px">1</td>
+								<td id="{lXy" class="" style="width:176.75px">1</td>
+							</tr>
+						</div>
+					</tbody>
+				</table>
+			</div>
+			<div style="display:contents" dir="ltr">
+				<figure id="358427d3-80c3-806d-903e-ea16ac7b758d" class="image"><a href="assets/c12.png"><img
+							style="width:703.96875px" src="assets/c12.png" /></a></figure>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-8004-8380-cf0117eb7dab" class=""><strong>Analyse (évolution dans le
+						temps)</strong></p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80ed-9b47-db24a8dff51c" class="">L’analyse du tableau montre une évolution
+					irrégulière des opérations de creusement, d’équipement et d’autorisation entre 2014 et 2024.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80b0-a4fc-e019a43f43f0" class="">On observe d’abord une année 2015 relativement
+					dynamique avec une augmentation globale des trois types d’opérations, notamment les autorisations
+					(11) et les équipements (10). Cela peut indiquer une phase d’investissement ou de structuration
+					importante.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80ee-8d79-cc47d95b586a" class="">À l’inverse, certaines années comme 2018 et 2019
+					montrent une baisse du creusement (1 à 3 opérations), malgré un maintien stable des autorisations et
+					équipements, ce qui suggère une continuité administrative mais une activité terrain plus faible.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80eb-8691-ef84c945b574" class="">L’année 2020 marque un léger ralentissement
+					global, avec des valeurs faibles dans toutes les catégories, ce qui peut refléter un contexte de
+					perturbation des activités.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-80f2-a806-dc020166fb9d" class="">À partir de 2021, on remarque une reprise
+					progressive des équipements et autorisations, mais avec un creusement nul ou très faible, ce qui
+					indique une dépendance croissante à la mise à niveau plutôt qu’à la création de nouveaux points.</p>
+			</div>
+			<div style="display:contents" dir="auto">
+				<p id="358427d3-80c3-800d-94cb-c19adcd2f86b" class="">Globalement, ces résultats montrent que les
+					activités sont plus stables au niveau administratif (autorisation et équipement) que sur le terrain
+					(creusement), avec des fluctuations importantes selon les années.</p>
+			</div>
+		</div>
+	</article>
+	<span class="sans" style="font-size:14px;padding-top:2em"></span>
+
+	<script src="script_Rapport_Eau.js"></script>
+</body>
+
+</html>
